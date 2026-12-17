@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2610.23166">ICLR 2027 Paper</a>
+  <a href="https://arxiv.org/abs/2610.23166">Paper</a>
   &nbsp;·&nbsp;
   <a href="https://explainthatmove.com">Website</a>
   &nbsp;·&nbsp;
