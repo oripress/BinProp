@@ -6,6 +6,8 @@
   <a href="https://scholar.google.com/citations?hl=en&amp;user=rQ1T2-cAAAAJ&amp;view_op=list_works">Alexander Golubev</a>
 </p>
 
+<p align="center">ICLR 2027</p>
+
 <p align="center">
   <a href="https://nebius.com"><img src="docs/assets/nebius-logo.svg" alt="Nebius" width="131" height="36"></a>
 </p>
