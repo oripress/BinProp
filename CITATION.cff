@@ -10,17 +10,19 @@ authors:
 version: 0.1.0
 license: MIT
 preferred-citation:
-  type: generic
+  type: conference-paper
   title: "Explaining Chess and Go with Discovered Motifs"
   authors:
     - family-names: Press
       given-names: Ori
     - family-names: Golubev
       given-names: Alexander
-  year: 2026
+  year: 2027
+  collection-title: "International Conference on Learning Representations"
+  conference:
+    name: "International Conference on Learning Representations (ICLR)"
   url: "https://arxiv.org/abs/2610.23166"
-  date-published: 2026-11-25
   identifiers:
     - type: other
       value: "arXiv:2610.23166"
-      description: "arXiv preprint"
+      description: "arXiv identifier"

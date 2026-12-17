@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2610.23166">Paper</a>
+  <a href="https://arxiv.org/abs/2610.23166">ICLR 2027 Paper</a>
   &nbsp;·&nbsp;
   <a href="https://explainthatmove.com">Website</a>
   &nbsp;·&nbsp;
@@ -103,10 +103,11 @@ the code checks are not a security sandbox.
 ## BibTeX
 
 ```bibtex
-@misc{press2026explainingchessdiscoveredmotifs,
+@inproceedings{press2027explainingchessdiscoveredmotifs,
   title         = {{Explaining Chess and Go with Discovered Motifs}},
   author        = {Ori Press and Alexander Golubev},
-  year          = {2026},
+  booktitle     = {International Conference on Learning Representations},
+  year          = {2027},
   eprint        = {2610.23166},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CL},
